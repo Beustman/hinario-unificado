@@ -1,16 +1,20 @@
-Hinário 0.4.0 — 2026-11-23
-
-Importante:
-• Seus dados continuam guardados ao atualizar: os atrelamentos (mesclas) que você fez, os hinos recentes e as suas configurações ficam no aparelho. Não é preciso desinstalar nada.
-• A atualização tem cerca de 100 MB, porque todas as partituras vêm dentro do app. Se puder, atualize usando o Wi-Fi.
-• As próximas melhorias também chegam por aqui: o app avisa sozinho quando houver versão nova, e é só tocar em "Atualizar agora".
+Hinário 0.5.0 — 2026-11-30
 
 Novidades:
+• Ouvir os hinos: toque no fone (🎧) no canto de cima do hino para ouvir. Os hinos do Hinário Novo tocam o áudio do hino antigo correspondente.
+• Nova aba "Ouvir": tocar todos em ordem aleatória, só os seus favoritos, ou cada série (Hinos, Cânticos, Suplementos) em ordem ou aleatória. Também dá para procurar um hino pelo número ou título.
+• Hinos com mais de uma gravação (versão A, B...): no player aparecem botões para escolher a versão.
+• O player fica embaixo da tela enquanto você usa o app. Toque nele para ver a barra de tempo, pular, repetir ou abrir a letra.
+
+Importante:
+• Os áudios tocam pela internet (Wi-Fi ou dados): não ocupam espaço no celular. Novos áudios aparecem sozinhos, sem precisar atualizar o app.
+
+Novidades da versão 0.4.0 (para quem ainda não tinha):
 • Favoritos: toque na estrela no canto de cima do hino para favoritar. No Índice, o botão ★ (depois do N) mostra só os seus favoritos.
 • Anotação do hino: escreva até 15 caracteres (ex.: A15, A25) em "Anotar". Ela aparece em vermelho no cabeçalho do hino, no Índice e na busca. Toque nela para mudar ou apagar.
 • Cópia de segurança: em Ajustes › Meus dados, guarde num arquivo os seus atrelamentos (mesclas), favoritos, anotações e configurações de partituras, e restaure ao trocar de celular.
 
-Melhorias:
+Melhorias da versão 0.4.0 (para quem ainda não tinha):
 • Na partitura, tocar na parte de cima da tela mostra os botões em vez de virar a tela sem querer.
 • Antes de baixar uma atualização pelos dados móveis, o app avisa o tamanho e pergunta se quer continuar.
 • O app avisa se não conseguir salvar algo no aparelho (antes falhava em silêncio).
@@ -31,4 +35,4 @@ Melhorias da versão 0.3.0 (para quem ainda não tinha):
 • Partituras com mais de uma página aparecem como uma só, em sequência.
 • O PDF original continua disponível no Google Drive pelo menu do leitor.
 
-Android: https://github.com/Beustman/hinario-unificado/releases/download/v0.4.0/Hinario-0.4.0.apk
+Android: https://github.com/Beustman/hinario-unificado/releases/download/v0.5.0/Hinario-0.5.0.apk

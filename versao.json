@@ -1,34 +1,43 @@
 {
-  "versao": "0.4.0",
-  "codigo": 4,
-  "data": "2026-11-23",
+  "versao": "0.5.0",
+  "codigo": 5,
+  "data": "2026-11-30",
   "minimo_codigo": 0,
   "notas": [
     {
-      "titulo": "Importante",
+      "titulo": "Novidades",
       "itens": [
-        "Seus dados continuam guardados ao atualizar: os atrelamentos (mesclas) que você fez, os hinos recentes e as suas configurações ficam no aparelho. Não é preciso desinstalar nada.",
-        "A atualização tem cerca de 100 MB, porque todas as partituras vêm dentro do app. Se puder, atualize usando o Wi-Fi.",
-        "As próximas melhorias também chegam por aqui: o app avisa sozinho quando houver versão nova, e é só tocar em \"Atualizar agora\"."
+        "Ouvir os hinos: toque no fone (🎧) no canto de cima do hino para ouvir. Os hinos do Hinário Novo tocam o áudio do hino antigo correspondente.",
+        "Nova aba \"Ouvir\": tocar todos em ordem aleatória, só os seus favoritos, ou cada série (Hinos, Cânticos, Suplementos) em ordem ou aleatória. Também dá para procurar um hino pelo número ou título.",
+        "Hinos com mais de uma gravação (versão A, B...): no player aparecem botões para escolher a versão.",
+        "O player fica embaixo da tela enquanto você usa o app. Toque nele para ver a barra de tempo, pular, repetir ou abrir a letra."
       ]
     },
     {
-      "titulo": "Novidades",
+      "titulo": "Importante",
+      "itens": [
+        "Os áudios tocam pela internet (Wi-Fi ou dados): não ocupam espaço no celular. Novos áudios aparecem sozinhos, sem precisar atualizar o app."
+      ]
+    },
+    {
+      "titulo": "Novidades da versão 0.4.0 (para quem ainda não tinha)",
       "itens": [
         "Favoritos: toque na estrela no canto de cima do hino para favoritar. No Índice, o botão ★ (depois do N) mostra só os seus favoritos.",
         "Anotação do hino: escreva até 15 caracteres (ex.: A15, A25) em \"Anotar\". Ela aparece em vermelho no cabeçalho do hino, no Índice e na busca. Toque nela para mudar ou apagar.",
         "Cópia de segurança: em Ajustes › Meus dados, guarde num arquivo os seus atrelamentos (mesclas), favoritos, anotações e configurações de partituras, e restaure ao trocar de celular."
-      ]
+      ],
+      "versao": "0.4.0"
     },
     {
-      "titulo": "Melhorias",
+      "titulo": "Melhorias da versão 0.4.0 (para quem ainda não tinha)",
       "itens": [
         "Na partitura, tocar na parte de cima da tela mostra os botões em vez de virar a tela sem querer.",
         "Antes de baixar uma atualização pelos dados móveis, o app avisa o tamanho e pergunta se quer continuar.",
         "O app avisa se não conseguir salvar algo no aparelho (antes falhava em silêncio).",
         "Menos consultas de atualização: no máximo uma por hora ao voltar para o app.",
         "Funciona melhor em tablets e celulares antigos (Android 8 em diante). Se o aparelho precisar atualizar o \"Android System WebView\", o app mostra um aviso explicando o que fazer."
-      ]
+      ],
+      "versao": "0.4.0"
     },
     {
       "titulo": "Novidades da versão 0.3.0 (para quem ainda não tinha)",
@@ -54,9 +63,9 @@
     }
   ],
   "android": {
-    "url": "https://github.com/Beustman/hinario-unificado/releases/download/v0.4.0/Hinario-0.4.0.apk",
-    "sha256": "9971813c441821da50010fc422e483ee73c875d739ed7265d7e44080ab311a7b",
-    "tamanho": 104097342
+    "url": "https://github.com/Beustman/hinario-unificado/releases/download/v0.5.0/Hinario-0.5.0.apk",
+    "sha256": "c9fcc623414c051cf1b4cda32605216bf9d74484956cafdaffebafa42a073255",
+    "tamanho": 104119016
   },
   "partituras_hn": {
     "url": "https://beustman.github.io/hinario-unificado/partituras_hn.json",
