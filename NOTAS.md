@@ -1,13 +1,24 @@
-Hinário 0.5.0 — 2026-11-30
+Hinário 0.6.0 — 2026-11-30
 
 Novidades:
+• Hinário Infantil: nova série "I" no teclado e no Índice, com os 288 hinos (Infantil do 1 ao 233 e Juvenil do 234 ao 288), a letra e o áudio de cada um. No Índice eles aparecem separados por CD.
+• Listas de reprodução: em Ouvir › Minhas listas, monte a lista do ensaio ou do culto com o nome que quiser, na ordem que quiser. Com o hino aberto, use "Adicionar a uma lista" no fim da letra.
+• Compartilhar a lista: envie pelo WhatsApp para os irmãos. Quem recebe toca no link e o app guarda a lista, com a letra e o áudio de cada hino.
+• Escolha o que toca no aleatório: na aba Ouvir, marque quais hinários entram (por exemplo, só Hinos e Cânticos). O Infantil e o Juvenil têm botões próprios.
+
+Melhorias:
+• Playback: a gravação cantada é sempre a principal. O playback (só instrumental) aparece no player com o nome "Playback", e os hinos que só têm playback vêm marcados.
+• No hino infantil, uma etiqueta mostra quando há letra parecida em outro hinário (toque para abrir). Buscar no Infantil abre sempre o hino infantil.
+• As listas de reprodução entram na cópia de segurança (Ajustes › Meus dados).
+
+Importante:
+• Para abrir uma lista recebida, quem recebe também precisa estar nesta versão.
+
+Novidades da versão 0.5.0 (para quem ainda não tinha):
 • Ouvir os hinos: toque no fone (🎧) no canto de cima do hino para ouvir. Os hinos do Hinário Novo tocam o áudio do hino antigo correspondente.
 • Nova aba "Ouvir": tocar todos em ordem aleatória, só os seus favoritos, ou cada série (Hinos, Cânticos, Suplementos) em ordem ou aleatória. Também dá para procurar um hino pelo número ou título.
 • Hinos com mais de uma gravação (versão A, B...): no player aparecem botões para escolher a versão.
 • O player fica embaixo da tela enquanto você usa o app. Toque nele para ver a barra de tempo, pular, repetir ou abrir a letra.
-
-Importante:
-• Os áudios tocam pela internet (Wi-Fi ou dados): não ocupam espaço no celular. Novos áudios aparecem sozinhos, sem precisar atualizar o app.
 
 Novidades da versão 0.4.0 (para quem ainda não tinha):
 • Favoritos: toque na estrela no canto de cima do hino para favoritar. No Índice, o botão ★ (depois do N) mostra só os seus favoritos.
@@ -35,4 +46,4 @@ Melhorias da versão 0.3.0 (para quem ainda não tinha):
 • Partituras com mais de uma página aparecem como uma só, em sequência.
 • O PDF original continua disponível no Google Drive pelo menu do leitor.
 
-Android: https://github.com/Beustman/hinario-unificado/releases/download/v0.5.0/Hinario-0.5.0.apk
+Android: https://github.com/Beustman/hinario-unificado/releases/download/v0.6.0/Hinario-0.6.0.apk
