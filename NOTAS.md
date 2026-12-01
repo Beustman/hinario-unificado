@@ -1,18 +1,20 @@
-Hinário 0.6.0 — 2026-11-30
+Hinário 0.6.1 — 2026-11-30
 
-Novidades:
+Melhorias:
+• O PDF dos atrelamentos manuais agora sai pelo botão "Gerar PDF e compartilhar": você escolhe para quem enviar.
+• A cópia de segurança mostra quantas listas de reprodução você tem.
+• Uma lista recebida pelo link não é perguntada de novo ao reabrir o app.
+
+Novidades da versão 0.6.0 (para quem ainda não tinha):
 • Hinário Infantil: nova série "I" no teclado e no Índice, com os 288 hinos (Infantil do 1 ao 233 e Juvenil do 234 ao 288), a letra e o áudio de cada um. No Índice eles aparecem separados por CD.
 • Listas de reprodução: em Ouvir › Minhas listas, monte a lista do ensaio ou do culto com o nome que quiser, na ordem que quiser. Com o hino aberto, use "Adicionar a uma lista" no fim da letra.
 • Compartilhar a lista: envie pelo WhatsApp para os irmãos. Quem recebe toca no link e o app guarda a lista, com a letra e o áudio de cada hino.
 • Escolha o que toca no aleatório: na aba Ouvir, marque quais hinários entram (por exemplo, só Hinos e Cânticos). O Infantil e o Juvenil têm botões próprios.
 
-Melhorias:
+Melhorias da versão 0.6.0 (para quem ainda não tinha):
 • Playback: a gravação cantada é sempre a principal. O playback (só instrumental) aparece no player com o nome "Playback", e os hinos que só têm playback vêm marcados.
 • No hino infantil, uma etiqueta mostra quando há letra parecida em outro hinário (toque para abrir). Buscar no Infantil abre sempre o hino infantil.
 • As listas de reprodução entram na cópia de segurança (Ajustes › Meus dados).
-
-Importante:
-• Para abrir uma lista recebida, quem recebe também precisa estar nesta versão.
 
 Novidades da versão 0.5.0 (para quem ainda não tinha):
 • Ouvir os hinos: toque no fone (🎧) no canto de cima do hino para ouvir. Os hinos do Hinário Novo tocam o áudio do hino antigo correspondente.
@@ -46,4 +48,4 @@ Melhorias da versão 0.3.0 (para quem ainda não tinha):
 • Partituras com mais de uma página aparecem como uma só, em sequência.
 • O PDF original continua disponível no Google Drive pelo menu do leitor.
 
-Android: https://github.com/Beustman/hinario-unificado/releases/download/v0.6.0/Hinario-0.6.0.apk
+Android: https://pub-6212fea82bfb41e8840f5d524c180c6a.r2.dev/app/Hinario-0.6.1.apk
