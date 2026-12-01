@@ -35,12 +35,14 @@
   <p class="resumo" id="resumo"></p>
   <div class="cartao" id="cartao-hinos"><ul class="hinos" id="hinos"></ul></div>
   <a class="botao" id="abrir" href="#">Abrir no app Hinário</a>
+  <a class="botao secundario" id="abrir-web" href="#">Abrir na versão web (iPhone)</a>
   <button class="botao secundario" id="copiar" type="button">Copiar o link da lista</button>
   <p class="dica">No app, a lista aparece em <b>Ouvir › Minhas listas</b>, com a letra e o áudio de cada hino.</p>
   <div class="cartao" style="margin-top:16px">
     <b>O botão não abriu o app?</b>
     <ol>
-      <li>Atualize o app Hinário (as listas chegaram na versão 0.6.0) ou <a href="./">instale por aqui</a>.</li>
+      <li>Android: atualize o app Hinário (as listas chegaram na versão 0.6.0) ou <a href="./">instale por aqui</a>.</li>
+      <li>iPhone: use o botão da versão web. Se você já instalou o Hinário na tela inicial, copie o link e cole no app em <b>Ouvir › Receber lista</b>.</li>
       <li>Ou toque em "Copiar o link da lista" e, no app, vá em <b>Ouvir › Receber lista</b> e cole.</li>
     </ol>
   </div>
@@ -61,6 +63,7 @@
     document.getElementById("cartao-hinos").style.display = "none";
     document.getElementById("abrir").style.display = "none";
     document.getElementById("copiar").style.display = "none";
+    document.getElementById("abrir-web").style.display = "none";
     return;
   }
   document.getElementById("resumo").textContent = itens.length + (itens.length === 1 ? " hino" : " hinos");
@@ -76,6 +79,14 @@
   document.getElementById("abrir").href = android
     ? "intent://lista?" + consulta + "#Intent;scheme=hinario;package=br.org.igreja.hinario;S.browser_fallback_url=" + encodeURIComponent(volta) + ";end"
     : "hinario://lista?" + consulta;
+  // Versão web (iPhone, ou quem não tem o app): abre o Hinário no navegador já com a lista.
+  var WEB = "https://hinario-igreja.pages.dev/";
+  var ios = /iPad|iPhone|iPod/.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
+  var web = document.getElementById("abrir-web"), app = document.getElementById("abrir");
+  web.href = WEB + "#" + consulta;
+  if (ios) {                                   // no iPhone não existe o app instalável: a versão web é o botão principal
+    app.style.display = "none"; web.className = "botao"; web.textContent = "Abrir a lista no Hinário";
+  } else web.textContent = "Abrir na versão web";
   document.getElementById("copiar").addEventListener("click", function () {
     var b = this, link = location.href;
     function ok() { b.textContent = "Link copiado ✓"; setTimeout(function () { b.textContent = "Copiar o link da lista"; }, 2500); }
