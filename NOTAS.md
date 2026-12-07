@@ -1,6 +1,37 @@
-Hinário 0.6.1 — 2026-11-30
+Hinário 0.10.0 — 2026-12-07
 
-Melhorias:
+Novidades:
+• Áudios do Hinário Novo: 1.053 hinos do HN agora têm gravação própria. O 🎧 do HN toca esse áudio; quando o HN ainda não tem, continua tocando o do hino antigo atrelado.
+• Na aba Ouvir, o Hinário Novo tem cartão próprio (em ordem ou aleatório), filtro "HN" na lista e entra na escolha do aleatório.
+
+Novidades da versão 0.9.0 (para quem ainda não tinha):
+• Notas na partitura: toque em ✎ na barra da partitura e depois no lugar onde quer escrever (ou segure o dedo no ponto). Digite o que quiser, escolha a cor e salve. A nota fica presa naquele ponto da música, mesmo com zoom, com o celular deitado ou trocando de tela. Arraste uma nota para mudar o lugar; toque nela para ler o texto inteiro ou editar. Em "Minhas notas" você vê todas, vai direto a cada uma e escolhe mostrar o texto, só o número ou esconder.
+• Minha observação: no fim de cada hino há um espaço para escrever até 600 caracteres — um sentimento, uma lembrança, uma observação. Salva sozinho.
+• Voltar 10 segundos no player, no mini-player e na notificação do celular, para ouvir de novo um trecho.
+• Hino que não está no hinário nas listas de reprodução: coloque o nome e até 2 links para ouvir em outro lugar (YouTube, Spotify, Drive…). Os links vão junto quando a lista é compartilhada.
+
+Melhorias da versão 0.9.0 (para quem ainda não tinha):
+• As notas das partituras e as observações dos hinos ficam só no seu aparelho e entram na cópia de segurança (Ajustes › Meus dados).
+• No hino, a etiqueta "♪ Partitura" mostra quantas notas você já escreveu nela.
+
+Correções da versão 0.9.0 (para quem ainda não tinha):
+• Importar configurações de partituras agora inclui as do Hinário Infantil.
+
+Novidades da versão 0.8.0 (para quem ainda não tinha):
+• Controle pelo fone, pelo relógio e pelo volante do carro: o hino que está tocando aparece na notificação e na tela de bloqueio, com tocar/pausar, anterior, próximo e a barra de tempo. Os botões do fone Bluetooth e do volante trocam de hino.
+• O hino continua tocando com a tela apagada.
+
+Melhorias da versão 0.8.0 (para quem ainda não tinha):
+• Ao desconectar o fone, o hino pausa sozinho (não sai de repente no alto-falante).
+
+Novidades da versão 0.7.1 (para quem ainda não tinha):
+• Mais 92 hinos do Infantil e do Juvenil ganharam partitura ou cifra. Agora são 263 dos 288, e todo o Juvenil (do 234 ao 288) já tem.
+
+Novidades da versão 0.7.0 (para quem ainda não tinha):
+• Partituras e cifras do Hinário Infantil: 171 hinos infantis agora têm partitura (melodia com cifra) ou a cifra com a letra. No hino, toque em "♪ Partitura" ou "♪ Cifra" para abrir em tela cheia, com zoom, paginação e troca automática, como no Hinário Novo.
+• O número do hino aparece no canto de cada partitura do Infantil, igual às do Hinário Novo.
+
+Melhorias da versão 0.6.1 (para quem ainda não tinha):
 • O PDF dos atrelamentos manuais agora sai pelo botão "Gerar PDF e compartilhar": você escolhe para quem enviar.
 • A cópia de segurança mostra quantas listas de reprodução você tem.
 • Uma lista recebida pelo link não é perguntada de novo ao reabrir o app.
@@ -48,4 +79,4 @@ Melhorias da versão 0.3.0 (para quem ainda não tinha):
 • Partituras com mais de uma página aparecem como uma só, em sequência.
 • O PDF original continua disponível no Google Drive pelo menu do leitor.
 
-Android: https://pub-6212fea82bfb41e8840f5d524c180c6a.r2.dev/app/Hinario-0.6.1.apk
+Android: https://pub-6212fea82bfb41e8840f5d524c180c6a.r2.dev/app/Hinario-0.10.0.apk

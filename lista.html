@@ -6,7 +6,8 @@
 <meta name="robots" content="noindex">
 <title>Lista do Hinário</title>
 <!-- Página do link de uma lista de reprodução compartilhada pelo app (publicada como lista.html por
-     publicar_versao.py). A lista vem inteira depois do "#" do endereço (n = nome, h = códigos dos hinos):
+     publicar_versao.py). A lista vem inteira depois do "#" do endereço (n = nome, h = códigos dos hinos;
+     "X1" em h = hino de fora do hinário, com título em x1= e links em x1a= / x1b=):
      nada é enviado a servidor. O botão abre o app pelo esquema hinario://lista. -->
 <style>
   :root { --fundo: #f2f6fc; --cartao: #fff; --texto: #18212f; --suave: #5d6b7e; --borda: #d6dfec; --primaria: #2f6fed; --sobre: #fff; }
@@ -20,6 +21,9 @@
   .cartao { background: var(--cartao); border: 1px solid var(--borda); border-radius: 16px; padding: 14px 16px; margin-bottom: 14px; }
   .hinos { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
   .hinos li { background: var(--fundo); border: 1px solid var(--borda); border-radius: 10px; padding: 6px 10px; font-weight: 700; color: var(--primaria); }
+  .hinos li.fora { flex-basis: 100%; color: var(--texto); font-weight: 600; }
+  .hinos li.fora small { color: var(--suave); font-weight: 600; }
+  .hinos li.fora a { display: inline-block; margin: 4px 8px 0 0; font-size: 14px; }
   .botao { display: block; width: 100%; text-align: center; text-decoration: none; background: var(--primaria); color: var(--sobre); border: 0; border-radius: 14px; padding: 15px 16px; font: inherit; font-weight: 800; font-size: 17px; cursor: pointer; }
   .secundario { background: transparent; color: var(--primaria); border: 1.5px solid var(--primaria); margin-top: 10px; font-size: 15px; padding: 12px 16px; }
   .dica { color: var(--suave); font-size: 14px; margin: 12px 0 0; }
@@ -54,7 +58,20 @@
   var nome = "Lista", itens = [];
   try { if (mn) nome = decodeURIComponent(mn[1].replace(/\+/g, " ")).slice(0, 60) || "Lista"; } catch (e) {}
   try { if (mh) itens = decodeURIComponent(mh[1]).split(","); } catch (e) {}
-  itens = itens.filter(function (c) { return /^(HN-\d{4}(-[A-Za-z0-9]{1,3})?|[A-Z]{1,2}-\d{3})$/.test(c); }).slice(0, 200);
+  function campo(k) {
+    var m = dados.match(new RegExp("(?:^|&)" + k + "=([^&]*)"));
+    try { return m ? decodeURIComponent(m[1].replace(/\+/g, " ")) : ""; } catch (e) { return ""; }
+  }
+  var extras = [];                             // campos dos hinos de fora, repassados ao app junto com a lista
+  itens = itens.filter(function (c) { return /^(HN-\d{4}(-[A-Za-z0-9]{1,3})?|[A-Z]{1,2}-\d{3}|X\d{1,3})$/.test(c); }).slice(0, 200);
+  itens = itens.filter(function (c) {
+    if (!/^X/.test(c)) return true;
+    var k = "x" + c.slice(1), t = campo(k);
+    if (!t) return false;
+    extras.push("&" + k + "=" + encodeURIComponent(t));
+    ["a", "b"].forEach(function (s) { var u = campo(k + s); if (u) extras.push("&" + k + s + "=" + encodeURIComponent(u)); });
+    return true;
+  });
   document.getElementById("nome").textContent = nome;          // textContent: o nome nunca vira HTML
   document.title = nome + " — Lista do Hinário";
   var ul = document.getElementById("hinos");
@@ -68,11 +85,25 @@
   }
   document.getElementById("resumo").textContent = itens.length + (itens.length === 1 ? " hino" : " hinos");
   itens.forEach(function (c) {
-    var p = c.split("-"), li = document.createElement("li");
-    li.textContent = p[0] + " " + parseInt(p[1], 10) + (p[2] ? "-" + p[2] : "");
+    var li = document.createElement("li");
+    if (/^X/.test(c)) {                        // hino de fora do hinário: título + links (só http/https)
+      var k = "x" + c.slice(1);
+      li.className = "fora";
+      li.appendChild(document.createTextNode(campo(k).slice(0, 80) + " "));
+      var sm = document.createElement("small"); sm.textContent = "(fora do hinário)"; li.appendChild(sm);
+      ["a", "b"].forEach(function (s) {
+        var u = campo(k + s); if (!/^https?:\/\/[^\s]+$/i.test(u)) return;
+        var a = document.createElement("a"); a.href = u; a.target = "_blank"; a.rel = "noopener noreferrer";
+        var host = (u.match(/^https?:\/\/(?:www\.|m\.)?([^\/?#:]+)/i) || [0, "link"])[1];
+        a.textContent = "▶ Ouvir em " + host; li.appendChild(document.createElement("br")); li.appendChild(a);
+      });
+    } else {
+      var p = c.split("-");
+      li.textContent = p[0] + " " + parseInt(p[1], 10) + (p[2] ? "-" + p[2] : "");
+    }
     ul.appendChild(li);
   });
-  var consulta = "n=" + encodeURIComponent(nome) + "&h=" + itens.join(",");
+  var consulta = "n=" + encodeURIComponent(nome) + "&h=" + itens.join(",") + extras.join("");
   var android = /Android/i.test(navigator.userAgent);
   var volta = location.href.split("#")[0].replace(/lista\.html.*$/, "");
   // Android: intent com o pacote do app e, se o app não estiver instalado, a página de download.

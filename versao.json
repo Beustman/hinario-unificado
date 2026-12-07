@@ -1,16 +1,79 @@
 {
-  "versao": "0.6.1",
-  "codigo": 7,
-  "data": "2026-11-30",
+  "versao": "0.10.0",
+  "codigo": 12,
+  "data": "2026-12-07",
   "minimo_codigo": 0,
   "notas": [
     {
-      "titulo": "Melhorias",
+      "titulo": "Novidades",
+      "itens": [
+        "Áudios do Hinário Novo: 1.053 hinos do HN agora têm gravação própria. O 🎧 do HN toca esse áudio; quando o HN ainda não tem, continua tocando o do hino antigo atrelado.",
+        "Na aba Ouvir, o Hinário Novo tem cartão próprio (em ordem ou aleatório), filtro \"HN\" na lista e entra na escolha do aleatório."
+      ]
+    },
+    {
+      "titulo": "Novidades da versão 0.9.0 (para quem ainda não tinha)",
+      "itens": [
+        "Notas na partitura: toque em ✎ na barra da partitura e depois no lugar onde quer escrever (ou segure o dedo no ponto). Digite o que quiser, escolha a cor e salve. A nota fica presa naquele ponto da música, mesmo com zoom, com o celular deitado ou trocando de tela. Arraste uma nota para mudar o lugar; toque nela para ler o texto inteiro ou editar. Em \"Minhas notas\" você vê todas, vai direto a cada uma e escolhe mostrar o texto, só o número ou esconder.",
+        "Minha observação: no fim de cada hino há um espaço para escrever até 600 caracteres — um sentimento, uma lembrança, uma observação. Salva sozinho.",
+        "Voltar 10 segundos no player, no mini-player e na notificação do celular, para ouvir de novo um trecho.",
+        "Hino que não está no hinário nas listas de reprodução: coloque o nome e até 2 links para ouvir em outro lugar (YouTube, Spotify, Drive…). Os links vão junto quando a lista é compartilhada."
+      ],
+      "versao": "0.9.0"
+    },
+    {
+      "titulo": "Melhorias da versão 0.9.0 (para quem ainda não tinha)",
+      "itens": [
+        "As notas das partituras e as observações dos hinos ficam só no seu aparelho e entram na cópia de segurança (Ajustes › Meus dados).",
+        "No hino, a etiqueta \"♪ Partitura\" mostra quantas notas você já escreveu nela."
+      ],
+      "versao": "0.9.0"
+    },
+    {
+      "titulo": "Correções da versão 0.9.0 (para quem ainda não tinha)",
+      "itens": [
+        "Importar configurações de partituras agora inclui as do Hinário Infantil."
+      ],
+      "versao": "0.9.0"
+    },
+    {
+      "titulo": "Novidades da versão 0.8.0 (para quem ainda não tinha)",
+      "itens": [
+        "Controle pelo fone, pelo relógio e pelo volante do carro: o hino que está tocando aparece na notificação e na tela de bloqueio, com tocar/pausar, anterior, próximo e a barra de tempo. Os botões do fone Bluetooth e do volante trocam de hino.",
+        "O hino continua tocando com a tela apagada."
+      ],
+      "versao": "0.8.0"
+    },
+    {
+      "titulo": "Melhorias da versão 0.8.0 (para quem ainda não tinha)",
+      "itens": [
+        "Ao desconectar o fone, o hino pausa sozinho (não sai de repente no alto-falante)."
+      ],
+      "versao": "0.8.0"
+    },
+    {
+      "titulo": "Novidades da versão 0.7.1 (para quem ainda não tinha)",
+      "itens": [
+        "Mais 92 hinos do Infantil e do Juvenil ganharam partitura ou cifra. Agora são 263 dos 288, e todo o Juvenil (do 234 ao 288) já tem."
+      ],
+      "versao": "0.7.1"
+    },
+    {
+      "titulo": "Novidades da versão 0.7.0 (para quem ainda não tinha)",
+      "itens": [
+        "Partituras e cifras do Hinário Infantil: 171 hinos infantis agora têm partitura (melodia com cifra) ou a cifra com a letra. No hino, toque em \"♪ Partitura\" ou \"♪ Cifra\" para abrir em tela cheia, com zoom, paginação e troca automática, como no Hinário Novo.",
+        "O número do hino aparece no canto de cada partitura do Infantil, igual às do Hinário Novo."
+      ],
+      "versao": "0.7.0"
+    },
+    {
+      "titulo": "Melhorias da versão 0.6.1 (para quem ainda não tinha)",
       "itens": [
         "O PDF dos atrelamentos manuais agora sai pelo botão \"Gerar PDF e compartilhar\": você escolhe para quem enviar.",
         "A cópia de segurança mostra quantas listas de reprodução você tem.",
         "Uma lista recebida pelo link não é perguntada de novo ao reabrir o app."
-      ]
+      ],
+      "versao": "0.6.1"
     },
     {
       "titulo": "Novidades da versão 0.6.0 (para quem ainda não tinha)",
@@ -85,9 +148,9 @@
     }
   ],
   "android": {
-    "url": "https://pub-6212fea82bfb41e8840f5d524c180c6a.r2.dev/app/Hinario-0.6.1.apk",
-    "sha256": "ce97aac203900b0fd7c5b8607f18d85887a0302eaf08774b83c6a438d0b1f6bc",
-    "tamanho": 104188611
+    "url": "https://pub-6212fea82bfb41e8840f5d524c180c6a.r2.dev/app/Hinario-0.10.0.apk",
+    "sha256": "d85bf07897d319646490eccfcd3becde79fbc6e38efaa86ce6d146ea17f1f03f",
+    "tamanho": 122971999
   },
   "partituras_hn": {
     "url": "https://hinario-igreja.pages.dev/baixar/partituras_hn.json",
