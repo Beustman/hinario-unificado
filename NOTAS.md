@@ -1,6 +1,25 @@
-Hinário 0.10.0 — 2026-12-07
+Hinário 1.0.0 — 2026-12-07
 
 Novidades:
+• Versão 1.0: o Hinário passa a ser a versão oficial.
+• Nova identidade: a logo agora é um hinário aberto, com a pauta nas páginas e a fita marcadora dourada, em azul-marinho e dourado. O ícone, a tela de abertura e as cores do app acompanham o novo visual, no tema claro e no escuro.
+• Índice completo: a lista mostra todos os hinos ao rolar (antes parava nos 150 primeiros).
+
+Melhorias:
+• O app abre mais rápido: o gerador de PDF só é carregado quando é usado, e as telas de Ouvir e Ajustes só são montadas quando você entra nelas.
+• O Índice abre na hora, sem a pausa da primeira vez.
+• Mais leve enquanto toca: a barra de progresso do player e a da troca automática de tela da partitura não travam mais a rolagem.
+• A aba Ouvir consulta os áudios novos no máximo a cada 10 minutos, gastando menos internet.
+• No Índice, o teclado só aparece quando você toca na lupa ou no campo de busca.
+• Banco de dados dos hinos mais enxuto (cerca de 15% menor).
+
+Correções:
+• Apagar uma nota da partitura voltou a funcionar: a confirmação agora aparece dentro da própria partitura (a caixa do sistema não abria em tela cheia). O mesmo vale para "Apagar todas" e para as confirmações da configuração da partitura.
+• A observação longa de um hino agora abre no tamanho certo quando você chega pela busca ou pelo Índice.
+• O que você está escrevendo na observação não se perde mais quando o app recebe uma atualização dos áudios.
+• A versão web volta a abrir em iPhones com iOS mais antigo.
+
+Novidades da versão 0.10.0 (para quem ainda não tinha):
 • Áudios do Hinário Novo: 1.053 hinos do HN agora têm gravação própria. O 🎧 do HN toca esse áudio; quando o HN ainda não tem, continua tocando o do hino antigo atrelado.
 • Na aba Ouvir, o Hinário Novo tem cartão próprio (em ordem ou aleatório), filtro "HN" na lista e entra na escolha do aleatório.
 
@@ -79,4 +98,4 @@ Melhorias da versão 0.3.0 (para quem ainda não tinha):
 • Partituras com mais de uma página aparecem como uma só, em sequência.
 • O PDF original continua disponível no Google Drive pelo menu do leitor.
 
-Android: https://pub-6212fea82bfb41e8840f5d524c180c6a.r2.dev/app/Hinario-0.10.0.apk
+Android: https://pub-6212fea82bfb41e8840f5d524c180c6a.r2.dev/app/Hinario-1.0.0.apk
