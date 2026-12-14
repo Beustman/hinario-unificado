@@ -1,11 +1,28 @@
-Hinário 1.0.0 — 2026-12-07
+Hinário 1.1.0 — 2026-12-14
 
 Novidades:
+• Fila de reprodução, como nos apps de música: o player mostra qual é o próximo hino ("A seguir") e, tocando em "Fila", você vê a lista inteira do que vai tocar. Toque num hino da fila para ouvi-lo, segure ≡ e arraste para mudar a ordem ou toque no ✕ para tirar.
+• Repetir mais fácil: no player há três opções claras — Não repetir, Repetir a lista e Repetir o hino.
+• Botão Parar: no mini-player (✕) e no painel (■ Parar). Ele para de vez e some com a tarja do player e com a notificação.
+• Listas: ▶ ao lado de cada hino toca a lista a partir dele, e o hino que está tocando aparece marcado.
+• Copiar a letra: segure o dedo sobre a letra (ou o título) para selecionar um trecho e copiar ou compartilhar com os irmãos. A letra continua só para leitura; o número da estrofe não entra no que é copiado.
+
+Melhorias:
+• Logo renovada: o hinário aberto ficou bem maior dentro do ícone (antes parecia perdido no círculo), com traços mais grossos e nítidos, notas maiores e uma luz dourada suave ao fundo. Vale para o ícone, a tela de abertura e a barra do app.
+• Hino sem áudio na lista (de fora do hinário ou ainda sem gravação) aparece na fila riscado e o player pula sozinho para o próximo que tem áudio, para frente e para trás.
+• Lista recebida com o mesmo nome de uma que você já tem agora atualiza essa lista, em vez de criar outra.
+• Mudar a ordem da lista ficou mais simples: segure ≡ e arraste o hino para o lugar certo (a lista rola sozinha perto da borda).
+• Tirou um hino da lista sem querer? Aparece "Desfazer" por alguns segundos.
+• O 🎧 de um hino que já está na fila só pula para ele, sem desmontar a fila.
+• Áudio com defeito é pulado sem travar a fila; sem internet, o player para e avisa.
+• O painel mostra de onde vem a fila (nome da lista, série, Favoritos ou Aleatório).
+
+Novidades da versão 1.0.0 (para quem ainda não tinha):
 • Versão 1.0: o Hinário passa a ser a versão oficial.
 • Nova identidade: a logo agora é um hinário aberto, com a pauta nas páginas e a fita marcadora dourada, em azul-marinho e dourado. O ícone, a tela de abertura e as cores do app acompanham o novo visual, no tema claro e no escuro.
 • Índice completo: a lista mostra todos os hinos ao rolar (antes parava nos 150 primeiros).
 
-Melhorias:
+Melhorias da versão 1.0.0 (para quem ainda não tinha):
 • O app abre mais rápido: o gerador de PDF só é carregado quando é usado, e as telas de Ouvir e Ajustes só são montadas quando você entra nelas.
 • O Índice abre na hora, sem a pausa da primeira vez.
 • Mais leve enquanto toca: a barra de progresso do player e a da troca automática de tela da partitura não travam mais a rolagem.
@@ -13,7 +30,7 @@ Melhorias:
 • No Índice, o teclado só aparece quando você toca na lupa ou no campo de busca.
 • Banco de dados dos hinos mais enxuto (cerca de 15% menor).
 
-Correções:
+Correções da versão 1.0.0 (para quem ainda não tinha):
 • Apagar uma nota da partitura voltou a funcionar: a confirmação agora aparece dentro da própria partitura (a caixa do sistema não abria em tela cheia). O mesmo vale para "Apagar todas" e para as confirmações da configuração da partitura.
 • A observação longa de um hino agora abre no tamanho certo quando você chega pela busca ou pelo Índice.
 • O que você está escrevendo na observação não se perde mais quando o app recebe uma atualização dos áudios.
@@ -98,4 +115,4 @@ Melhorias da versão 0.3.0 (para quem ainda não tinha):
 • Partituras com mais de uma página aparecem como uma só, em sequência.
 • O PDF original continua disponível no Google Drive pelo menu do leitor.
 
-Android: https://pub-6212fea82bfb41e8840f5d524c180c6a.r2.dev/app/Hinario-1.0.0.apk
+Android: https://pub-6212fea82bfb41e8840f5d524c180c6a.r2.dev/app/Hinario-1.1.0.apk
